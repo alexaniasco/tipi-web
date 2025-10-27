@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test Aileron Font</title>
+    <style>
+      @font-face {
+        font-family: "Aileron";
+        src: url("/fonts/Aileron-Regular.otf") format("opentype");
+        font-weight: 400;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Aileron";
+        src: url("/fonts/Aileron-Bold.otf") format("opentype");
+        font-weight: 700;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      body {
+        font-family: "Aileron", sans-serif;
+        padding: 20px;
+        background: #f0f0f0;
+      }
+
+      .test-text {
+        font-size: 24px;
+        margin: 20px 0;
+        padding: 10px;
+        background: white;
+        border-radius: 5px;
+      }
+
+      .bold {
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Test de Fuente Aileron</h1>
+
+    <div class="test-text">
+      Texto normal con Aileron: "The quick brown fox jumps over the lazy dog"
+    </div>
+
+    <div class="test-text bold">
+      Texto en negrita con Aileron: "The quick brown fox jumps over the lazy
+      dog"
+    </div>
+
+    <div class="test-text">
+      Texto en español: "El veloz murciélago hindú comía feliz cardillo y kiwi"
+    </div>
+
+    <div class="test-text">Números: 0123456789</div>
+
+    <div class="test-text">Símbolos: !@#$%^&*()_+-=[]{}|;':",./<>?</div>
+  </body>
+</html>

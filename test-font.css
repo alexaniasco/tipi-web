@@ -1,0 +1,29 @@
+/* Test Aileron Font Loading */
+@font-face {
+    font-family: 'Aileron';
+    src: url('/fonts/Aileron-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Aileron';
+    src: url('/fonts/Aileron-Bold.otf') format('opentype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+.test-aileron {
+    font-family: 'Aileron', Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.test-aileron-bold {
+    font-family: 'Aileron', Arial, sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.5;
+}
